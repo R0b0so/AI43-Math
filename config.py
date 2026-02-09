@@ -1,0 +1,1 @@
+GEMINI_API_KEY = "AIzaSyDDfkgGeMY_KffoINN0mk4FOR92bh1-Ry4"
